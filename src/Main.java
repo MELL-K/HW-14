@@ -20,5 +20,6 @@ public class Main {
         System.out.println((order));
         System.out.println(order.equals(order1));
         System.out.println(order1.equals(order));
+
     }
 }
