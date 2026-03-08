@@ -1,5 +1,6 @@
 import java.util.Objects;
 
+
 public class Main {
     public static void main(String[] args) {
         Product telephon = new Product(1, "Nokia 3310", 4000, "Телефон");
@@ -20,5 +21,6 @@ public class Main {
         System.out.println((order));
         System.out.println(order.equals(order1));
         System.out.println(order1.equals(order));
+
     }
 }
